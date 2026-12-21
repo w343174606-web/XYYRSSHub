@@ -86,7 +86,7 @@
         "dotenv": "17.4.2",
         "entities": "8.0.0",
         "etag": "1.8.1",
-        "fanfou-sdk": "6.0.0",
+        "fanfou-sdk": "7.0.0",
         "google-play-scraper": "10.1.2",
         "googleapis": "171.4.0",
         "header-generator": "2.1.82",
